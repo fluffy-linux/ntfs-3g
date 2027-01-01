@@ -4463,7 +4463,7 @@ static fuse_fstype load_fuse_module(void)
 	int i;
 	struct stat st;
 	pid_t pid;
-	const char *cmd = "/sw/kmod/bin/modprobe";
+	const char *cmd = "/sw/kmod-core/bin/modprobe";
 	char *env = (char*)NULL;
 	struct timespec req = { 0, 100000000 };   /* 100 msec */
 	fuse_fstype fstype;
